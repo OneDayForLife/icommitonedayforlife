@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>I COMMIT | One Day For Life</title>
+  <meta name="description" content="I COMMIT by Shawn Hogan — a journey of resilience and the One Day For Life mindset." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home">
+        <img src="assets/logo.png" alt="I COMMIT logo" />
+        <span>I COMMIT</span>
+      </a>
+      <nav class="site-nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#creed">The Creed</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-primary" href="#book">Get the Book</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-bg"></div>
+      <div class="container hero-grid">
+        <div class="book-showcase" id="book">
+          <div class="book-3d">
+            <div class="book-spine">
+              <span>I COMMIT</span>
+            </div>
+            <div class="book-front">
+              <p class="eyebrow">Shawn Hogan</p>
+              <h1>I COMMIT</h1>
+              <p class="book-subtitle">A Journey of Resilience and<br>The One Day For Life Mindset</p>
+              <div class="book-divider"></div>
+              <p class="book-author">Shawn Hogan</p>
+              <p class="book-role">U.S. Army Veteran & Founder of the I COMMIT Movement</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="wheel-panel">
+          <div class="panel-header">
+            <span></span>
+            <h2>Spin & Choose Your Path</h2>
+            <span></span>
+          </div>
+
+          <div class="wheel-wrap">
+            <div class="pointer"></div>
+            <div id="wheel" class="wheel">
+              <button class="wheel-center" id="spinButton" type="button" aria-label="Spin wheel">SPIN</button>
+              <div class="segment red"><span>Join the Movement</span></div>
+              <div class="segment green"><span>Take the 30-Day Challenge</span></div>
+              <div class="segment blue"><span>Book Shawn to Speak</span></div>
+            </div>
+          </div>
+
+          <button class="btn btn-dark spin-now" id="spinNow" type="button">Spin Now</button>
+          <div id="result" class="result-box" aria-live="polite">Ready to commit?</div>
+        </div>
+      </div>
+
+      <div class="hero-copy container">
+        <h3>One Day Can Change Everything.</h3>
+        <p>Are you ready to commit?</p>
+      </div>
+    </section>
+
+    <section id="about" class="section section-light">
+      <div class="container two-col">
+        <div>
+          <p class="section-label">About the Book</p>
+          <h2>The first thing visitors see should be the mission.</h2>
+          <p>
+            I COMMIT is a story of resilience, recovery, faith, and forward motion. This site is designed to put the book front and center while giving every visitor three clear next steps.
+          </p>
+        </div>
+        <div class="card-grid">
+          <article class="info-card">
+            <h3>Join the Movement</h3>
+            <p>Build community around the One Day For Life mindset and connect with people ready to grow.</p>
+          </article>
+          <article class="info-card">
+            <h3>Book Shawn to Speak</h3>
+            <p>Bring the I COMMIT message to conferences, teams, schools, churches, or veteran communities.</p>
+          </article>
+          <article class="info-card">
+            <h3>Take the 30-Day Challenge</h3>
+            <p>Turn inspiration into action with one intentional commitment at a time.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="creed" class="section section-dark">
+      <div class="container creed-box">
+        <p class="section-label">The Creed</p>
+        <h2>This is my creed.</h2>
+        <p>
+          I commit to identifying where I am, choosing commitment over comfort, overcoming through systems and faith, moving forward not backward, manifesting my vision through belief, inspiring others by sharing my story, and thriving one day for life.
+        </p>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-light">
+      <div class="container contact-box">
+        <div>
+          <p class="section-label">Contact</p>
+          <h2>Ready to take the next step?</h2>
+          <p>Use this section for your speaking inquiries, challenge signups, and book interest.</p>
+        </div>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="mailto:ICOMMITonedayforlife@gmail.com">Email Shawn</a>
+          <a class="btn btn-outline" href="#home">Back to Top</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>© 2026 Shawn Hogan · I COMMIT · One Day For Life</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
